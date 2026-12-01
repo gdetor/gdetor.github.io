@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>GID</title>
+    <link>https://gdetor.github.io/</link>
+    <description>Recent content on GID</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <copyright>Copyright © 2024, Georgios Is. Detorakis.</copyright>
+    <lastBuildDate>Wed, 23 Apr 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://gdetor.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>An introduction to self-organizing maps</title>
+      <link>https://gdetor.github.io/posts/som/</link>
+      <pubDate>Fri, 29 Dec 2023 00:00:00 +0000</pubDate>
+      <guid>https://gdetor.github.io/posts/som/</guid>
+      <description>This post presents the classical self-organizing map algorithm proposed by Grossberg [1] and Teuvo Kohonen [2]. We explain the algorithm&amp;rsquo;s fundamental aspects and applications and offer a basic implementation in Pytorch.&#xA;Introduction Let us begin with a prevalent problem in science. We often have to deal with data that live in a high-dimensional space $\mathcal{X} \in \mathbb{R}^k$. When $k &amp;gt; 3$, things get rough for people who need help to visualize what&amp;rsquo;s happening.</description>
+    </item>
+    <item>
+      <title>Genetic Algorithms &amp; Island Models</title>
+      <link>https://gdetor.github.io/posts/genetic_algorithms/</link>
+      <pubDate>Thu, 28 Apr 2022 00:00:00 +0000</pubDate>
+      <guid>https://gdetor.github.io/posts/genetic_algorithms/</guid>
+      <description>In this post, we explore genetic algorithms (GAs) and the so-called island model (IM). GAs and the IM are optimization methods used to maximize or minimize a cost function.&#xA;What is Optimization? Let&amp;rsquo;s see an example of an optimization problem we all face every day. Let&amp;rsquo;s assume you&amp;rsquo;d like to go and grab a couple of coffee from your favorite coffee shop. Typically, you ask Google to find the fastest way to the store from your current location.</description>
+    </item>
+    <item>
+      <title>Organs-on-Chip-as-a-Service: A proposal bridging cloud services and scientific experiments</title>
+      <link>https://gdetor.github.io/posts/cloudlab/</link>
+      <pubDate>Mon, 28 Nov 2022 00:00:00 +0000</pubDate>
+      <guid>https://gdetor.github.io/posts/cloudlab/</guid>
+      <description>Abstract Technological advancements enable delicate and complex experiments on small-scale devices, such as organs-on-chips, improving and accelerating research. At the same time, an ever-increasing diversity of hardware platforms is accessible via cloud services. This perspective article describes our vision for the future of organs-on-chips. We present the main idea behind organs-on-chips as a cloud service, a brief description of the proposed infrastructure, and some applications.&#xA;Keywors Organs-on-chips, tissue-as-a-service, cloud computing, neuroscience, experiments</description>
+    </item>
+    <item>
+      <title>How do we compute a Gramian Angular Field (GAF) for time series?</title>
+      <link>https://gdetor.github.io/posts/gaf/</link>
+      <pubDate>Wed, 23 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://gdetor.github.io/posts/gaf/</guid>
+      <description>Here, we briefly introduce the Gramian Angular Field (GAF) method proposed by [1] to convert time series into images without losing much information. Thus, we can use those images with deep neural networks and computer vision methods to analyze or classify time series. Following [1], we present the main idea behind GAF: to obtain a matrix of similarities between temporal data points of a time series. To do so, the authors in [1] introduced the following algorithm:</description>
+    </item>
+    <item>
+      <title>Tips &amp; Tricks (Linux/Vim/Git/Programming)</title>
+      <link>https://gdetor.github.io/posts/tipsntricks/</link>
+      <pubDate>Wed, 20 Nov 2024 00:00:00 +0000</pubDate>
+      <guid>https://gdetor.github.io/posts/tipsntricks/</guid>
+      <description>In this post you can find various simple tricks and tips for Linux, Vim, Git, Python and many other stuff. All the material provided in this page has been suggested by many different sources such as Command Line Magic, Mastering Vim, kernel_perspective, nixCraft, and Linux Today. The material is free and can be redistributed and/or modified. There is no any warranty that they work for you or are suitable to your need.</description>
+    </item>
+    <item>
+      <title>Eigenvalue level repulsion</title>
+      <link>https://gdetor.github.io/posts/eigs_level_repulsion/</link>
+      <pubDate>Tue, 01 Oct 2024 00:00:00 +0000</pubDate>
+      <guid>https://gdetor.github.io/posts/eigs_level_repulsion/</guid>
+      <description>Imaging we have two matrices ${\bf A}, {\bf B}$ $\in \mathbb{R}^n$, that are both symmetric. Then, we know that both matrices have $n$ eigenvalues (multiplicity). Let&amp;rsquo;s start now, gradually morphing ${\bf A}$ to ${\bf B}$ using the following formula&#xA;$$ {\bf A}[t] = (1 - t) {\bf A} + t {\bf B}, $$&#xA;where $t \in [0, 1]$. What will happen is that matrix ${\bf A}$ will have multiple eigenvalues with probability zero, given we have chosen the matrices properly from the set of all real symmetric matrices.</description>
+    </item>
+    <item>
+      <title>How do we verify linear separability with Python?</title>
+      <link>https://gdetor.github.io/posts/linear_separability/</link>
+      <pubDate>Tue, 01 Oct 2024 00:00:00 +0000</pubDate>
+      <guid>https://gdetor.github.io/posts/linear_separability/</guid>
+      <description>Two sets $ A $ and $ B $ in an $ n $ dimensional Euclidean space are linearly separable if there exist $ n + 1 $ numbers $ w_i \in \mathbb{R} $ such that every point $ a \in A $ satisfies&#xA;$$ \sum_{i=1}^{n}w_i a_i &amp;gt; k, $$&#xA;and every point $ b \in B $ satisfies&#xA;$$ \sum_{i=1}^{n}w_i b_i &amp;lt; k, $$&#xA;where $ k \in \mathbb{R} $ defines a linear border (e.</description>
+    </item>
+    <item>
+      <title>Intersection points of curves</title>
+      <link>https://gdetor.github.io/posts/curves_intersection/</link>
+      <pubDate>Tue, 01 Oct 2024 00:00:00 +0000</pubDate>
+      <guid>https://gdetor.github.io/posts/curves_intersection/</guid>
+      <description>We often need to compute the points where two lines intersect or where a function intersects the x-axis (zero crossing). Here, we provide a Python script that does precisely that. Computes the points where two curves (lines, time series, etc.) intersect.&#xA;Hence, we provide a simple Python code that can compute the points $(x, y)$ where two curves, $ f(t) $ and g(t), intersect. The first step, and the easy one, is to take two points, one from each curve, $ (t_1, Y_f) $, and $ (t_1, Y_g) $, compute their distance, and check if it is smaller than an $ \epsilon $, where $ \epsilon $ is a tiny number close to zero.</description>
+    </item>
+    <item>
+      <title>Simple mathematical tricks in Python</title>
+      <link>https://gdetor.github.io/posts/math_tips/</link>
+      <pubDate>Tue, 01 Oct 2024 00:00:00 +0000</pubDate>
+      <guid>https://gdetor.github.io/posts/math_tips/</guid>
+      <description>In this post, you can find some helpful mathematical tips and tricks in the Python programming language.&#xA;Positive definite matrix Check if a given matrix $ \bf{A} $ is positive definite. If all the eigenvalues of matrix $ \bf{A} $ are positive then the matrix is positive definite.&#xA;1$ A = np.array([[1, 2], [2, 1]]) 2$ print(A) 3[[1 2] 4 [2 1]] 5 6$ np.all(np.linalg.eigvals(A) &amp;gt; 0) 7False # A is not a positive definite matrix 8 9$ A = np.</description>
+    </item>
+    <item>
+      <title>Autocorrelation Functions for Time Series</title>
+      <link>https://gdetor.github.io/posts/acf_pacf/</link>
+      <pubDate>Thu, 13 Oct 2022 00:00:00 +0000</pubDate>
+      <guid>https://gdetor.github.io/posts/acf_pacf/</guid>
+      <description>This post aims to provide some theoretical background on autocorrelation functions and how to use them to analyze time series. Furthermore, we show how to use the Autocorrelation (ACF) function and the Partial Autocorrelation (PACF) function to determine the parameters for an ARMA model.&#xA;Brief introduction to time series In a previous post (see here), we introduced some basic definitions and terminology about time series. We repeat the same definitions here to avoid forcing the reader to move back and forth.</description>
+    </item>
+    <item>
+      <title>Useful data transformations</title>
+      <link>https://gdetor.github.io/posts/normalization/</link>
+      <pubDate>Thu, 13 Oct 2022 00:00:00 +0000</pubDate>
+      <guid>https://gdetor.github.io/posts/normalization/</guid>
+      <description>This post briefly introduces fundamental data transformations such as mean subtraction (centering data), normalization, standardization, difference transform, and power transform. Furthermore, we provide simple examples of Python code for applying those transforms to real data. Moreover, we heavily rely on the sklearn Python package [1].&#xA;Mean subtraction Let&amp;rsquo;s assume we have some data in a vector $ {\bf x} $, and know that the mean value of $ {\bf x} $ is not zero.</description>
+    </item>
+    <item>
+      <title>Time series forecasting error metrics</title>
+      <link>https://gdetor.github.io/posts/errors/</link>
+      <pubDate>Thu, 05 May 2022 00:00:00 +0000</pubDate>
+      <guid>https://gdetor.github.io/posts/errors/</guid>
+      <description>In this post, we will explore the basic error measures used in time-series forecasting. Error measures provide a way to quantify the quality of a forecasting algorithm (e.g., the performance). First, we briefly introduce time series and the fundamental terms of forecasting. Second, we will introduce the most commonly used error measures and give examples. Finally, we provide a complete example of using errors in a real-life forecasting scenario.</description>
+    </item>
+    <item>
+      <title>Research Demos</title>
+      <link>https://gdetor.github.io/posts/demos/</link>
+      <pubDate>Tue, 13 Apr 2021 00:00:00 +0000</pubDate>
+      <guid>https://gdetor.github.io/posts/demos/</guid>
+      <description> The following videos demonstrate a computation model of primary somatosensory cortex undergoing self-organization. The model relies on Neural Field [1]. The complete mathematical/computational model as well as all the details and results are given in [2] and [3].&#xA;Self-organization of receptive fields (RFs) Evolution of a single RF during self-organization Evolution of multiple RFs during self-organization References Dynamics of pattern formation in lateral-inhibition type neural fields A Neural Field Model of the Somatosensory Cortex: Formation, Maintenance and Reorganization of Ordered Topographic Maps Structure of receptive fields in a computational model of area 3b of primary sensory cortex </description>
+    </item>
+    <item>
+      <title></title>
+      <link>https://gdetor.github.io/staticart/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://gdetor.github.io/staticart/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>About</title>
+      <link>https://gdetor.github.io/about/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://gdetor.github.io/about/</guid>
+      <description>Hi, my name is Georgios Is. Detorakis, and I’m a lecturer in Neuromorphic Systems at the Department of Computer Science of the University of Manchester. On this website, you can find information about my research, any software I have developed, and some artwork related to neuroscience and machine learning I have created over the years.&#xA;Here you can find my complete CV.&#xA;You can email me at g d e t o r _ a t _ g m a i l _ c o m</description>
+    </item>
+    <item>
+      <title>Artwork</title>
+      <link>https://gdetor.github.io/artwork/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://gdetor.github.io/artwork/</guid>
+      <description>Here are some scientific figures and images. The material provided on this webpage is distributed under the CC BY-SA 4.0 DEED license.&#xA;Basal Ganglia Circuitry Extracellular Recordings Neural Populations Closed-loop DBS on Basal Ganglia Crossbar Array Ball and Stick Neuron&amp;rsquo;s Model Topological Data Analysis Topologies XOR Neural Network Tensor Deep Galerkin Method Layer Skip Connection (ResNet) Recurrent Neural Network Feed-forward Neural Network Straight-through Estimator Bottleneck Distance (TDA) Placeholder Placeholder </description>
+    </item>
+    <item>
+      <title>Publications</title>
+      <link>https://gdetor.github.io/publications/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://gdetor.github.io/publications/</guid>
+      <description>Research Articles (peer-reviewed) Mitigating Involuntary Psychiatric Admissions and Enhancing Well-Being via Long-Acting Injectables: A Six-Month Contrast of Two Cognitively Impaired Community Subcohorts&#xA;E. I. Koiliari, G. Alevizopoulos, G. Is. Detorakis, A. Vakis, and E. L. Pasparakis&#xA;Accepted for publication in Psychiatry International&#xA;Six-Month Clinical Outcomes During Long-Acting Injectable Antipsychotic Maintenance in Patients With Psychosis and Intellectual or Cognitive Impairment: A Retrospective Cohort Study&#xA;E.I. Koiliari, G. Alevizopoulos, A. Vakis, I. Mouzas, O.</description>
+    </item>
+    <item>
+      <title>Research</title>
+      <link>https://gdetor.github.io/research/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://gdetor.github.io/research/</guid>
+      <description>Current Research Projects Continual learning &amp;amp; neural representations Animals and humans, due to their neuroplasticity and brains’ ability to learn and adapt, can continually learn without forgetting previously acquired knowledge. How exactly biological brains solve the problem of continual learning and catastrophic forgetting remains elusive. However, with the rise of deep learning, particularly AI, researchers and engineers are developing algorithms that learn from a continuous stream of data, acquiring new knowledge or skills over time and avoiding catastrophic forgetting.</description>
+    </item>
+    <item>
+      <title>Software</title>
+      <link>https://gdetor.github.io/software/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://gdetor.github.io/software/</guid>
+      <description>Gists Here you can find some code snippets or short source code for complete programs that might interest you.&#xA;Miscellaneous omnipyseed Omnipyseed is a tiny and simple Python package that can be used to seed random number generators (RNGs) of Python, Numpy, and Pytorch.&#xA;Programming Language: Python Source Code: PyPi timeseries_imputlorer Imputlorer is a collection of scripts implementing univariate time series imputation methods relying on sklearn. In addition, the repository provides statistical tools for evaluating and comparing the performance of different imputation techniques.</description>
+    </item>
+    <item>
+      <title>Teaching</title>
+      <link>https://gdetor.github.io/teaching/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://gdetor.github.io/teaching/</guid>
+      <description>Courses (University of Manchester) Reinforcement Learning COMP64202 (TBT Spring Semester 2027) Crash Courses Introduction to Neuroscience (2026/2027)&#xA;Crash course on the fundamentals of Neuroscience. The course consists of three parts covering the basics from neurons and glial cells, memory &amp;amp; learning, to systems neuroscience.&#xA;[Slide Deck-Part 1] [Slide Deck-Part 2] [Slide Deck-Part 3] [Reading List]&#xA;Introduction to Python&#xA;An introductory crash course on the Python Programming Language, heavily oriented for numerical computations.</description>
+    </item>
+  </channel>
+</rss>
